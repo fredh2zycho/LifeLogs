@@ -45,7 +45,7 @@
 #### From Source
 ```bash
 # Clone the repository
-git clone https://github.com/redlab/lifelog.git
+git clone https://github.com/fredh2zycho/lifelog.git
 
 # Open in Android Studio
 cd lifelog
@@ -55,7 +55,7 @@ cd lifelog
 ```
 
 #### Direct APK
-Download the latest APK from [Releases](https://github.com/redlab/lifelog/releases)
+Download the latest APK from [Releases]([https://github.com/fredh2zycho/LifeLogs/releases/tag/v1.0.0)
 
 ## 📱 Usage Guide
 

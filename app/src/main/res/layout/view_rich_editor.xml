@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- ── Formatting toolbar ── -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="@color/bg_secondary"
+        app:strokeColor="@color/divider"
+        app:strokeWidth="1dp"
+        android:layout_marginBottom="4dp">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp">
+
+                <!-- Bold -->
+                <ImageButton
+                    android:id="@+id/btnBold"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_bold"
+                    android:scaleType="center"
+                    android:contentDescription="Bold" />
+
+                <!-- Italic -->
+                <ImageButton
+                    android:id="@+id/btnItalic"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_italic"
+                    android:scaleType="center"
+                    android:layout_marginStart="2dp"
+                    android:contentDescription="Italic" />
+
+                <!-- Underline -->
+                <ImageButton
+                    android:id="@+id/btnUnderline"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_underline"
+                    android:scaleType="center"
+                    android:layout_marginStart="2dp"
+                    android:contentDescription="Underline" />
+
+                <!-- Strikethrough -->
+                <ImageButton
+                    android:id="@+id/btnStrike"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_strikethrough"
+                    android:scaleType="center"
+                    android:layout_marginStart="2dp"
+                    android:contentDescription="Strikethrough" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/divider"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="4dp" />
+
+                <!-- H1 -->
+                <Button
+                    android:id="@+id/btnH1"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:text="H1"
+                    android:textSize="12sp"
+                    android:textColor="@color/accent"
+                    android:background="@drawable/bg_format_btn"
+                    android:padding="0dp"
+                    style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+                <!-- H2 -->
+                <Button
+                    android:id="@+id/btnH2"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:text="H2"
+                    android:textSize="12sp"
+                    android:textColor="@color/colorPrimary"
+                    android:background="@drawable/bg_format_btn"
+                    android:layout_marginStart="2dp"
+                    android:padding="0dp"
+                    style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="24dp"
+                    android:background="@color/divider"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginEnd="4dp" />
+
+                <!-- Bullet -->
+                <ImageButton
+                    android:id="@+id/btnBullet"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_list"
+                    android:scaleType="center"
+                    android:contentDescription="Bullet list" />
+
+                <!-- Clear formatting -->
+                <ImageButton
+                    android:id="@+id/btnClearFormat"
+                    android:layout_width="40dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_format_btn"
+                    android:src="@drawable/ic_format_clear"
+                    android:scaleType="center"
+                    android:layout_marginStart="2dp"
+                    android:contentDescription="Clear formatting" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ── Text area ── -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/AppTextInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/etRichContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="7"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"
+            android:background="@null"
+            android:padding="12dp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

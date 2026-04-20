@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Brand (cyan/teal neon from logo) ── -->
+    <color name="colorPrimary">#00C9B1</color>       <!-- main teal -->
+    <color name="colorPrimaryDark">#009E8C</color>   <!-- deeper teal -->
+    <color name="colorPrimaryLight">#4DFFE8</color>  <!-- glow highlight -->
+    <color name="accent">#00E5C8</color>             <!-- bright neon cyan -->
+    <color name="accentGlow">#1A00E5C8</color>       <!-- translucent glow -->
+
+    <!-- ── Dark backgrounds (matching logo's deep dark) ── -->
+    <color name="bg_primary">#080F14</color>         <!-- near-black dark blue -->
+    <color name="bg_secondary">#0D1B24</color>       <!-- slightly lighter dark -->
+    <color name="bg_card">#111E28</color>            <!-- card surface -->
+    <color name="bg_card_locked">#0D1A22</color>     <!-- locked entry card -->
+
+    <!-- ── Text ── -->
+    <color name="text_primary">#E8FFFE</color>       <!-- near-white with teal tint -->
+    <color name="text_secondary">#7EC8BF</color>     <!-- muted teal -->
+    <color name="text_hint">#3D6B66</color>          <!-- very muted -->
+
+    <!-- ── UI details ── -->
+    <color name="divider">#1A3D4A</color>
+    <color name="stroke_teal">#1A00C9B1</color>
+    <color name="ripple_teal">#2200C9B1</color>
+
+    <!-- ── Status / system bars ── -->
+    <color name="statusBarColor">#050C11</color>
+    <color name="navBarColor">#080F14</color>
+
+    <!-- ── Biometric lock indicator ── -->
+    <color name="lock_color">#FF6B6B</color>         <!-- red lock badge -->
+    <color name="unlock_color">#00E5C8</color>       <!-- teal unlocked -->
+</resources>

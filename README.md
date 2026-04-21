@@ -7,6 +7,14 @@
 
 **Life Log** is a secure, all-in-one digital diary application designed for workers and busy individuals to capture and preserve life's precious moments. Whether it's a written thought, voice memo, photo, or video - your memories stay encrypted and protected.
 
+<img width="720" height="1560" alt="com redlab lifelogs (6)" src="https://github.com/user-attachments/assets/cd6b7268-2c94-4397-a0f0-bb807ebf0580" />
+<img width="720" height="1560" alt="com redlab lifelogs (5)" src="https://github.com/user-attachments/assets/b6b2649e-35f7-480b-becb-649881913c8f" />
+<img width="720" height="1560" alt="com redlab lifelogs (4)" src="https://github.com/user-attachments/assets/57de522c-091e-423d-97e6-9c6932f67523" />
+<img width="720" height="1560" alt="com redlab lifelogs (3)" src="https://github.com/user-attachments/assets/6868d7ea-3377-4baf-aeb0-7d6765478f30" />
+<img width="720" height="1560" alt="com redlab lifelogs (2)" src="https://github.com/user-attachments/assets/dffffe2e-c776-4291-b1dc-a44e8e1784ca" />
+<img width="720" height="1560" alt="com redlab lifelogs (7)" src="https://github.com/user-attachments/assets/f24d840c-27bc-4433-8ee6-bdd8b33e5232" />
+
+
 ## 🌟 Features
 
 ### 📝 Multi-Format Logging
